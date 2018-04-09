@@ -1,7 +1,4 @@
-Abstract
-Leonardo Perugini
-Matteo Menzolini
-Giulia Bologna
+AUTHORS: Leonardo Perugini, Matteo Menzolini, Giulia Bologna
 
 L’applicazione si occupa della gestione di alcuni servizi di un centro velico lacustre attraverso l’uso di un’interfaccia grafica. L’implementazione affronterà le problematiche inerenti al noleggio di attrezzature come barche e windsurf. Inoltre, sarà possibile tenere traccia delle attività sportive svolte presso il centro sia da privati sia con presenza di istruttore.
 Un ulteriore servizio riguarda la vendita di vari tipi di bevande e la gestione del magazzino. A fine giornata si potrà avere il prospetto degli incassi relativi alle attività svolte e al bar.
