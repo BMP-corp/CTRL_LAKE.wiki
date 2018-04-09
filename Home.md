@@ -1,1 +1,1 @@
-Welcome to the documents wiki!
+This is a Software Engineering University of Bologna project.
